@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I am Garvit Khatri
 
-<!--
-**Garvitkhatri/Garvitkhatri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA (Cyber Security) student at K.R. Mangalam University, Gurugram (Batch 2026-29).
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+|----------|--------------|
+| Languages | Python (Beginner), Bash |
+| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/Garvitkhatri/DeveloperPortfolio)
+- [JavaScript Console Quiz](https://github.com/Garvitkhatri/js-console-quiz)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/garvit-khatri-151127313/) | garvitkhatri05@gmail.com
